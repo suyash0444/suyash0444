@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+Its me, Suyash Khanal.
+I'm Currently working and learning both together on AI and ML.
+You can reach me for any kind of suggestion, advise or for help through my email, i.e. "suyashkhanal04@gmail.com".
 <!--
 **suyash0444/suyash0444** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
